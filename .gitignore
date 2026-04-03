@@ -1,0 +1,9 @@
+# Ignorar caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Opcional: también archivos temporales de Python
+*.py[cod]
+*$py.class
